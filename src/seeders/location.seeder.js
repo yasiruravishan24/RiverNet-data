@@ -24,13 +24,10 @@ const seedLocations = async () => {
       device_key: it.device_key,
       latitude: toNullIfZero(it.latitude),
       longitude: toNullIfZero(it.longitude),
-
-      // keep these ONLY if your Location table has these columns
       max_level: it.max_level ?? null,
       database_server: it.database_server ?? null,
     };
 
-    // upsert by unique key (device_key)
     const existing = await Location.findOne({ where: { device_key: it.device_key } });
 
     if (!existing) {

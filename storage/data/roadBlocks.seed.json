@@ -1,0 +1,26 @@
+[
+  {
+    "code": "rb-ratnapura-town-flood",
+    "road_point_code": "rp-ratnapura-town",
+    "status": "blocked",
+    "reason": "flood",
+    "source": "seed",
+    "note": "Simulated: water over road near Ratnapura town"
+  },
+  {
+    "code": "rb-kuruwita-town-flood",
+    "road_point_code": "rp-kuruwita-town",
+    "status": "blocked",
+    "reason": "flood",
+    "source": "seed",
+    "note": "Simulated: road affected near Kuruwita"
+  },
+  {
+    "code": "rb-eheliyagoda-town-flood",
+    "road_point_code": "rp-eheliyagoda-town",
+    "status": "blocked",
+    "reason": "flood",
+    "source": "seed",
+    "note": "Simulated: low-lying area near Eheliyagoda"
+  }
+]

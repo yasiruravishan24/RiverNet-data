@@ -7,6 +7,10 @@ import WaterLevel from "./waterLevel.model.js";
 import AlertRule from "./alertRule.model.js";
 import AlertEvent from "./alertEvent.model.js";
 
+import RescueCenter from "./rescueCenter.model.js";
+import RoadPoint from "./roadPoint.model.js";
+import RoadBlock from "./roadBlock.model.js";
+
 // ----------------------- Associations -----------------------
 
 // Region <-> Location
@@ -25,6 +29,9 @@ AlertRule.belongsTo(Location, { foreignKey: "location_id" });
 Location.hasMany(AlertEvent, { foreignKey: "location_id" });
 AlertEvent.belongsTo(Location, { foreignKey: "location_id" });
 
+RoadPoint.hasMany(RoadBlock, { foreignKey: "road_point_id" });
+RoadBlock.belongsTo(RoadPoint, { foreignKey: "road_point_id" });
+
 // ----------------------- Export -----------------------
 export {
   sequelize,
@@ -33,4 +40,7 @@ export {
   WaterLevel,
   AlertRule,
   AlertEvent,
+  RescueCenter,
+  RoadPoint,
+  RoadBlock,
 };

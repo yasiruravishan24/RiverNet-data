@@ -1,0 +1,50 @@
+[
+  {
+    "code": "rp-ratnapura-town",
+    "name": "Ratnapura Town Center",
+    "road_type": "A",
+    "latitude": 6.693124,
+    "longitude": 80.386436,
+    "is_active": true
+  },
+  {
+    "code": "rp-kuruwita-town",
+    "name": "Kuruwita Town",
+    "road_type": "B",
+    "latitude": 6.8218403,
+    "longitude": 80.3615079,
+    "is_active": true
+  },
+  {
+    "code": "rp-pelmadulla-town",
+    "name": "Pelmadulla Town",
+    "road_type": "A",
+    "latitude": 6.6344847,
+    "longitude": 80.5299541,
+    "is_active": true
+  },
+  {
+    "code": "rp-eheliyagoda-town",
+    "name": "Eheliyagoda Town",
+    "road_type": "A",
+    "latitude": 6.8376,
+    "longitude": 80.2273,
+    "is_active": true
+  },
+  {
+    "code": "rp-balangoda-town",
+    "name": "Balangoda Town Center",
+    "road_type": "A",
+    "latitude": 6.65883,
+    "longitude": 80.71236,
+    "is_active": true
+  },
+  {
+    "code": "rp-embilipitiya-town",
+    "name": "Embilipitiya Town Center",
+    "road_type": "A",
+    "latitude": 6.33407,
+    "longitude": 80.85383,
+    "is_active": true
+  }
+]

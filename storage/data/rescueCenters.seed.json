@@ -1,0 +1,32 @@
+[
+  {
+    "code": "rc-ratnapura-teaching-hospital",
+    "name": "Ratnapura Teaching Hospital",
+    "type": "hospital",
+    "address": "Ratnapura",
+    "phone": null,
+    "latitude": 6.68715,
+    "longitude": 80.3925,
+    "is_active": true
+  },
+  {
+    "code": "rc-balangoda-base-hospital",
+    "name": "Base Hospital - Balangoda",
+    "type": "hospital",
+    "address": "Balangoda",
+    "phone": null,
+    "latitude": 6.65883,
+    "longitude": 80.71236,
+    "is_active": true
+  },
+  {
+    "code": "rc-eheliyagoda-ds",
+    "name": "Eheliyagoda Divisional Secretariat",
+    "type": "ds-office",
+    "address": "Eheliyagoda",
+    "phone": null,
+    "latitude": 6.8376,
+    "longitude": 80.2273,
+    "is_active": true
+  }
+]

@@ -1,7 +1,7 @@
 import { query } from "express-validator";
 import { handleValidation } from "#middlewares/handleValidation.middleware.js";
 
-export const validateRiverLevel = [
+export const validateSearch = [
   query("lat")
     .exists().withMessage("lat is required")
     .bail()
