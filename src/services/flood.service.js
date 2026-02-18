@@ -40,8 +40,6 @@ export async function getFloodNearbyService({ lat, lng, radius = 10000 }) {
     { replacements: { lat, lng, radius: roadRadiusM }, type: QueryTypes.SELECT }
   );
 
-  console.log(isFlooded, 'hehehe')
-
   const blockedRoads = roads.map((r) => ({
     id: r.id,
     code: r.code,
